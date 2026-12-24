@@ -10,7 +10,7 @@ Pour assurer le bon fonctionnement de l'Application sans connexion Internet, Enj
 * Identifiant éphémère anonyme : Votre appareil génère un identifiant technique temporaire localement afin de permettre les échanges sur le Radar et dans les salons de discussion sans révéler votre identité réelle, votre numéro de téléphone ou votre adresse e-mail.
 * Données de profil et préférences locales : Votre pseudonyme choisi, vos paramètres de thème, votre historique local et l'état de vos accès Premium (premiumExpiresAt) sont stockés uniquement dans la mémoire sécurisée de votre téléphone.
 * Notifications locales : Utilisées uniquement pour vous alerter en cas de réception d'un message privé ou d'un signal SOS prioritaire lorsque l'application est en arrière-plan.
-
+* Localisation GPS volontaire (optionnelle) : Enjoyney ne suit jamais votre position en arrière-plan et n'affiche jamais votre localisation exacte sur le Radar. Vos coordonnées GPS ne sont utilisées localement et transmises via Bluetooth que si vous choisissez explicitement de les joindre à une alerte SOS ou à un message privé en cas d'urgence.
 3. Sécurité et Chiffrement
 * Chiffrement de bout en bout (E2E) : Les messages privés et les échanges au sein des canaux privés sont chiffrés directement sur l'appareil émetteur et ne peuvent être déchiffrés que par le ou les destinataires autorisés. Les appareils intermédiaires qui relaient les paquets via le réseau Mesh ne peuvent pas lire le contenu des messages.
 * Absence de cloud : Aucune base de données externe ne conserve vos messages. Si vous désinstallez l'Application ou effacez ses données locales, vos informations sont définitivement supprimées.
@@ -38,7 +38,7 @@ To operate without cellular data or Wi-Fi, Enjoyney relies strictly on local dev
 * Anonymous Ephemeral ID: Your device generates a temporary local identifier to enable Radar discovery and chat sessions without requiring your real name, phone number, or email address.
 * Local Profile & Preferences: Your chosen display nickname, app settings, local session data, and Premium entitlement status (premiumExpiresAt) are stored solely on your device.
 * Local Notifications: Used exclusively to alert you when receiving a private message or a priority SOS broadcast while the App is running in the background.
-
+* Voluntary GPS Location (Optional): Enjoyney never tracks your location in the background and never displays your exact position on the Radar. Your GPS coordinates are accessed locally and transmitted via Bluetooth only when you explicitly choose to attach them to a priority SOS alert or a private message in an emergency.
 3. Security & Encryption
 * End-to-End Encryption (E2E): Private messages and private channels are encrypted on the sender's device and can only be decrypted by the intended recipient(s). Intermediate devices relaying packets through the BLE Mesh cannot read message contents.
 * No Cloud Storage: We do not maintain a cloud database of user communications. Uninstalling the App permanently deletes all local data stored on your device.
